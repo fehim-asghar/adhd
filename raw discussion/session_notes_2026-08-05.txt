@@ -1,0 +1,12 @@
+# Session Notes - August 5, 2026
+
+## Core Architectural Decisions Locked In:
+1. **Pristine Light Mode**: We completely rejected "Dark Mode / Ethereal Glass". The app is a daylight-focused wellness tool. Off-white background, deep `#1A1A1A` text.
+2. **Asymmetrical Rhythm**: We rejected the AI-slop "50/50 identical card grid". The Study Goal is a massive typography hero section, while the Gym is a compact secondary module below it.
+3. **Database Architecture**: SQLite Hybrid Event Sourcing. We keep a permanent `events` log of every action (for the Tab 4 "Past Proof" feed), but we use an `app_state` table to do blazing fast O(1) calculations on app-mount.
+4. **4:00 AM Rollover**: The app day resets at 4:00 AM, not Midnight, accounting for ADHD revenge bedtime procrastination.
+5. **Brain Dump Wipes**: Ephemeral working memory. Automatically wipes every Sunday (with a warning prompt before it happens).
+6. **Gym Rest Days**: Strictly earned. You must log 6 *actual* workouts to get a rest day. Calendar skipping incurs penalties and delays the rest day.
+
+## The Fog of War is Clear
+The `implementation_plan.md` has been updated with every single one of these edge cases. Next step is `spec-to-issues`.

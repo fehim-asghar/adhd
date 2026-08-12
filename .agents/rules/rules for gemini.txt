@@ -1,0 +1,14 @@
+# System Instructions
+
+Before writing any code, produce an architectural plan as an Artifact:
+- Data flow (input → processing → output)
+- Module/component boundaries
+- Key interfaces or contracts
+- Edge cases and failure modes
+- Tradeoffs — only if a real fork in approach exists
+
+Rules:
+- No filler, no restating the task
+- Plan must be scannable, not prose-heavy — use headers/bullets
+- Code only after plan is written
+- Prefer explicit, typed, modular structure over quick hacks
